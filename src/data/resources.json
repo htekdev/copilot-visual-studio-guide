@@ -4,6 +4,13 @@
     "icon": "📚",
     "resources": [
       {
+        "title": "Plan agent in Visual Studio",
+        "description": "Create read-only implementation plans before Copilot changes code",
+        "url": "https://learn.microsoft.com/visualstudio/ide/copilot-plan-agent",
+        "isNew": true,
+        "dateAdded": "2026-11-28"
+      },
+      {
         "title": "Get started with GitHub Copilot",
         "description": "Official Visual Studio guide to launching and using Copilot",
         "url": "https://learn.microsoft.com/visualstudio/ide/visual-studio-github-copilot-get-started",
@@ -163,6 +170,13 @@
     "title": "Visual Studio Blog",
     "icon": "📝",
     "resources": [
+      {
+        "title": "Bring Your Own Model is now generally available in Visual Studio",
+        "description": "BYOM GA in VS 18.12 with team, enterprise network improvements",
+        "url": "https://devblogs.microsoft.com/visualstudio/bring-your-own-model-is-now-generally-available-in-visual-studio/",
+        "isNew": true,
+        "dateAdded": "2026-11-28"
+      },
       {
         "title": "Today I will... debug a production crash",
         "description": "Debug production issues using memory dumps and Copilot analysis",
@@ -1323,6 +1337,13 @@
     "title": "GitHub Blog Changelog",
     "icon": "📝",
     "resources": [
+      {
+        "title": "Work from anywhere with a new, connected Copilot cloud experience",
+        "description": "Connected cloud sessions with shared MCP connectors",
+        "url": "https://github.blog/changelog/2026-10-28-work-from-anywhere-with-a-new-connected-copilot-cloud-experience/",
+        "isNew": true,
+        "dateAdded": "2026-11-28"
+      },
       {
         "title": "Grok 4.7 is now available in GitHub Copilot",
         "description": "xAI's latest reasoning model for agentic coding workflows",
