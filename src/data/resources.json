@@ -4,6 +4,20 @@
     "icon": "📚",
     "resources": [
       {
+        "title": "Select and add models in Copilot",
+        "description": "Choose models and bring your own in Copilot Chat",
+        "url": "https://learn.microsoft.com/visualstudio/ide/copilot-select-add-models",
+        "isNew": true,
+        "dateAdded": "2026-12-05"
+      },
+      {
+        "title": "Use agent skills in Visual Studio",
+        "description": "Extend Copilot with reusable agent skills in Visual Studio",
+        "url": "https://learn.microsoft.com/visualstudio/ide/copilot-agent-skills",
+        "isNew": true,
+        "dateAdded": "2026-12-05"
+      },
+      {
         "title": "Plan agent in Visual Studio",
         "description": "Create read-only implementation plans before Copilot changes code",
         "url": "https://learn.microsoft.com/visualstudio/ide/copilot-plan-agent",
@@ -170,6 +184,13 @@
     "title": "Visual Studio Blog",
     "icon": "📝",
     "resources": [
+      {
+        "title": "Visual Studio November Update – Faster Workflows, Better Reviews",
+        "description": "VS 18.12: Change Groups and faster review workflows with Copilot",
+        "url": "https://devblogs.microsoft.com/visualstudio/visual-studio-november-update-faster-workflows-better-reviews/",
+        "isNew": true,
+        "dateAdded": "2026-12-05"
+      },
       {
         "title": "Bring Your Own Model is now generally available in Visual Studio",
         "description": "BYOM GA in VS 18.12 with team, enterprise network improvements",
@@ -1337,6 +1358,13 @@
     "title": "GitHub Blog Changelog",
     "icon": "📝",
     "resources": [
+      {
+        "title": "GitHub Copilot Fusion updates: more availability, benchmarks, and models",
+        "description": "Copilot Fusion now selectable in Visual Studio and github.com",
+        "url": "https://github.blog/changelog/2026-11-17-github-copilot-fusion-updates-more-availability-benchmarks-and-models/",
+        "isNew": true,
+        "dateAdded": "2026-12-05"
+      },
       {
         "title": "Work from anywhere with a new, connected Copilot cloud experience",
         "description": "Connected cloud sessions with shared MCP connectors",
