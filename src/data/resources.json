@@ -4,6 +4,20 @@
     "icon": "📚",
     "resources": [
       {
+        "title": "Copilot install and states in Visual Studio",
+        "description": "Understand Copilot installation and status states in the IDE",
+        "url": "https://learn.microsoft.com/visualstudio/ide/visual-studio-github-copilot-install-and-states",
+        "isNew": true,
+        "dateAdded": "2026-12-12"
+      },
+      {
+        "title": "Work with GitHub accounts in Visual Studio",
+        "description": "Add and manage GitHub accounts used by Copilot",
+        "url": "https://learn.microsoft.com/visualstudio/ide/work-with-github-accounts",
+        "isNew": true,
+        "dateAdded": "2026-12-12"
+      },
+      {
         "title": "Select and add models in Copilot",
         "description": "Choose models and bring your own in Copilot Chat",
         "url": "https://learn.microsoft.com/visualstudio/ide/copilot-select-add-models",
@@ -184,6 +198,13 @@
     "title": "Visual Studio Blog",
     "icon": "📝",
     "resources": [
+      {
+        "title": "MSVC Build Tools version 14.52 now generally available",
+        "description": "Upgrade to MSVC 14.52 with the @Modernize Copilot agent",
+        "url": "https://devblogs.microsoft.com/cppblog/msvc-build-tools-version-14-52-now-generally-available/",
+        "isNew": true,
+        "dateAdded": "2026-12-12"
+      },
       {
         "title": "Visual Studio November Update – Faster Workflows, Better Reviews",
         "description": "VS 18.12: Change Groups and faster review workflows with Copilot",
@@ -727,35 +748,35 @@
         "title": "Copilot in Visual Studio Just Got a Major Upgrade",
         "description": "Copilot Chat now runs on the Copilot SDK in VS 2026 18.12",
         "url": "https://devblogs.microsoft.com/visualstudio/copilot-in-visual-studio-just-got-a-major-upgrade/",
-        "isNew": true,
+        "isNew": false,
         "dateAdded": "2026-11-21"
       },
       {
         "title": "Announcing Visual Studio 2026 LTSC 18.11",
         "description": "Long-term servicing channel release for Visual Studio 2026",
         "url": "https://devblogs.microsoft.com/visualstudio/announcing-visual-studio-2026-ltsc-1811/",
-        "isNew": true,
+        "isNew": false,
         "dateAdded": "2026-11-21"
       },
       {
         "title": "Modernize .NET apps for Windows Arm64 with Copilot",
         "description": "Use the upgrade agent to migrate .NET apps to Arm64",
         "url": "https://devblogs.microsoft.com/dotnet/modernize-dotnet-apps-for-windows-arm64/",
-        "isNew": true,
+        "isNew": false,
         "dateAdded": "2026-11-21"
       },
       {
         "title": "Azure DevOps integration with the GitHub Copilot app",
         "description": "Public preview of agent sessions on Azure DevOps repos",
         "url": "https://devblogs.microsoft.com/devops/azure-devops-integration-with-the-github-copilot-app-public-preview/",
-        "isNew": true,
+        "isNew": false,
         "dateAdded": "2026-11-21"
       },
       {
         "title": "Azure DevOps and GitHub: Start Your Agentic Journey",
         "description": "Use Copilot agents with Azure DevOps work in VS and more",
         "url": "https://devblogs.microsoft.com/devops/azure-devops-and-github-start-your-agentic-journey-where-you-are/",
-        "isNew": true,
+        "isNew": false,
         "dateAdded": "2026-11-21"
       }
     ]
@@ -1359,6 +1380,20 @@
     "icon": "📝",
     "resources": [
       {
+        "title": "GitHub Copilot app, Microsoft Ignite releases",
+        "description": "Copilot app updates and Azure DevOps integration preview",
+        "url": "https://github.blog/changelog/2026-11-17-github-copilot-app-microsoft-ignite-releases",
+        "isNew": true,
+        "dateAdded": "2026-12-12"
+      },
+      {
+        "title": "GPT-6.3 Astra in GitHub Copilot",
+        "description": "New model available in the Visual Studio model picker",
+        "url": "https://github.blog/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/",
+        "isNew": true,
+        "dateAdded": "2026-12-12"
+      },
+      {
         "title": "GitHub Copilot Fusion updates: more availability, benchmarks, and models",
         "description": "Copilot Fusion now selectable in Visual Studio and github.com",
         "url": "https://github.blog/changelog/2026-11-17-github-copilot-fusion-updates-more-availability-benchmarks-and-models/",
@@ -1586,42 +1621,42 @@
         "title": "Connect Supabase, Box, Calendly, and more to Copilot",
         "description": "More GitHub-verified MCP connectors in public preview",
         "url": "https://github.blog/changelog/2026-11-18-connect-supabase-box-calendly-and-more-to-copilot/",
-        "isNew": true,
+        "isNew": false,
         "dateAdded": "2026-11-21"
       },
       {
         "title": "GitHub Copilot weekly releases — November 9",
         "description": "Weekly roundup of Copilot updates across surfaces",
         "url": "https://github.blog/changelog/2026-11-16-github-copilot-weekly-releases-november-9/",
-        "isNew": true,
+        "isNew": false,
         "dateAdded": "2026-11-21"
       },
       {
         "title": "GitHub Copilot weekly releases — November 2",
         "description": "Weekly roundup of Copilot updates across surfaces",
         "url": "https://github.blog/changelog/2026-11-06-github-copilot-weekly-releases-november-2/",
-        "isNew": true,
+        "isNew": false,
         "dateAdded": "2026-11-21"
       },
       {
         "title": "GitHub Copilot in Visual Studio — September update",
         "description": "Copilot features shipped in the Visual Studio September update",
         "url": "https://github.blog/changelog/2026-10-22-github-copilot-in-visual-studio-september-update-2/",
-        "isNew": true,
+        "isNew": false,
         "dateAdded": "2026-11-21"
       },
       {
         "title": "Control where GitHub Copilot customizations come from",
         "description": "Restrict agents, hooks and MCP servers sources by policy",
         "url": "https://github.blog/changelog/2026-11-16-control-where-github-copilot-customizations-come-from/",
-        "isNew": true,
+        "isNew": false,
         "dateAdded": "2026-11-21"
       },
       {
         "title": "GitHub Copilot CLI adds Microsoft Entra sign-in",
         "description": "Preview of Entra authentication for Copilot CLI",
         "url": "https://github.blog/changelog/2026-11-17-github-copilot-cli-adds-microsoft-entra-sign-in-as-a-preview/",
-        "isNew": true,
+        "isNew": false,
         "dateAdded": "2026-11-21"
       }
     ]
