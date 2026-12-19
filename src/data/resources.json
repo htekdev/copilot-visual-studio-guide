@@ -35,7 +35,7 @@
         "title": "Plan agent in Visual Studio",
         "description": "Create read-only implementation plans before Copilot changes code",
         "url": "https://learn.microsoft.com/visualstudio/ide/copilot-plan-agent",
-        "isNew": true,
+        "isNew": false,
         "dateAdded": "2026-11-28"
       },
       {
@@ -199,6 +199,20 @@
     "icon": "📝",
     "resources": [
       {
+        "title": "Copilot Code Reviews for Azure Repos is generally available",
+        "description": "Copilot reviews pull requests in Azure Repos, now GA",
+        "url": "https://devblogs.microsoft.com/devops/copilot-code-reviews-for-azure-repos-is-generally-available/",
+        "isNew": true,
+        "dateAdded": "2026-12-19"
+      },
+      {
+        "title": "Customize Visual Studio with our latest settings updates",
+        "description": "Fonts & Colors and new settings experience in the November update",
+        "url": "https://devblogs.microsoft.com/visualstudio/customize-visual-studio-with-our-latest-settings-updates/",
+        "isNew": true,
+        "dateAdded": "2026-12-19"
+      },
+      {
         "title": "MSVC Build Tools version 14.52 now generally available",
         "description": "Upgrade to MSVC 14.52 with the @Modernize Copilot agent",
         "url": "https://devblogs.microsoft.com/cppblog/msvc-build-tools-version-14-52-now-generally-available/",
@@ -216,7 +230,7 @@
         "title": "Bring Your Own Model is now generally available in Visual Studio",
         "description": "BYOM GA in VS 18.12 with team, enterprise network improvements",
         "url": "https://devblogs.microsoft.com/visualstudio/bring-your-own-model-is-now-generally-available-in-visual-studio/",
-        "isNew": true,
+        "isNew": false,
         "dateAdded": "2026-11-28"
       },
       {
@@ -1404,7 +1418,7 @@
         "title": "Work from anywhere with a new, connected Copilot cloud experience",
         "description": "Connected cloud sessions with shared MCP connectors",
         "url": "https://github.blog/changelog/2026-10-28-work-from-anywhere-with-a-new-connected-copilot-cloud-experience/",
-        "isNew": true,
+        "isNew": false,
         "dateAdded": "2026-11-28"
       },
       {
