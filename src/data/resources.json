@@ -4,6 +4,55 @@
     "icon": "📚",
     "resources": [
       {
+        "title": "About GitHub Copilot Chat in Visual Studio",
+        "description": "Overview of Copilot Chat features in Visual Studio",
+        "url": "https://learn.microsoft.com/visualstudio/ide/visual-studio-github-copilot-chat",
+        "isNew": true,
+        "dateAdded": "2026-12-26"
+      },
+      {
+        "title": "Customize chat responses",
+        "description": "Tailor Copilot Chat responses with custom instructions and more",
+        "url": "https://learn.microsoft.com/visualstudio/ide/copilot-chat-context",
+        "isNew": true,
+        "dateAdded": "2026-12-26"
+      },
+      {
+        "title": "Manage chat context in GitHub Copilot Chat",
+        "description": "Reference files, symbols, and other context in chat prompts",
+        "url": "https://learn.microsoft.com/visualstudio/ide/copilot-chat-context-references",
+        "isNew": true,
+        "dateAdded": "2026-12-26"
+      },
+      {
+        "title": "How Copilot Chat uses context",
+        "description": "Understand how Copilot Chat gathers and applies context",
+        "url": "https://learn.microsoft.com/visualstudio/ide/copilot-context-overview",
+        "isNew": true,
+        "dateAdded": "2026-12-26"
+      },
+      {
+        "title": "GitHub Copilot usage and models",
+        "description": "Track Copilot usage and choose models in Visual Studio",
+        "url": "https://learn.microsoft.com/visualstudio/ide/copilot-usage-and-models",
+        "isNew": true,
+        "dateAdded": "2026-12-26"
+      },
+      {
+        "title": "Troubleshoot GitHub Copilot state",
+        "description": "Diagnose and fix Copilot status problems in Visual Studio",
+        "url": "https://learn.microsoft.com/visualstudio/ide/visual-studio-github-copilot-troubleshoot",
+        "isNew": true,
+        "dateAdded": "2026-12-26"
+      },
+      {
+        "title": "Admin controls for GitHub Copilot in Visual Studio",
+        "description": "How admins manage Copilot availability and features",
+        "url": "https://learn.microsoft.com/visualstudio/ide/visual-studio-github-copilot-admin",
+        "isNew": true,
+        "dateAdded": "2026-12-26"
+      },
+      {
         "title": "Copilot install and states in Visual Studio",
         "description": "Understand Copilot installation and status states in the IDE",
         "url": "https://learn.microsoft.com/visualstudio/ide/visual-studio-github-copilot-install-and-states",
@@ -21,14 +70,14 @@
         "title": "Select and add models in Copilot",
         "description": "Choose models and bring your own in Copilot Chat",
         "url": "https://learn.microsoft.com/visualstudio/ide/copilot-select-add-models",
-        "isNew": true,
+        "isNew": false,
         "dateAdded": "2026-12-05"
       },
       {
         "title": "Use agent skills in Visual Studio",
         "description": "Extend Copilot with reusable agent skills in Visual Studio",
         "url": "https://learn.microsoft.com/visualstudio/ide/copilot-agent-skills",
-        "isNew": true,
+        "isNew": false,
         "dateAdded": "2026-12-05"
       },
       {
@@ -199,6 +248,27 @@
     "icon": "📝",
     "resources": [
       {
+        "title": "GitHub Copilot meets Microsoft IQ!",
+        "description": "Bring Microsoft IQ work context to your coding assistant",
+        "url": "https://devblogs.microsoft.com/microsoft365dev/github-copilot-meets-microsoft-iq/",
+        "isNew": true,
+        "dateAdded": "2026-12-26"
+      },
+      {
+        "title": "Plugin for Microsoft Foundry is now generally available in the GitHub Copilot app",
+        "description": "Microsoft Foundry plugin reaches GA in the GitHub Copilot app",
+        "url": "https://devblogs.microsoft.com/foundry/plugin-for-microsoft-foundry-is-now-generally-available-in-the-github-copilot-app/",
+        "isNew": true,
+        "dateAdded": "2026-12-26"
+      },
+      {
+        "title": "Announcing WPA MCP: AI-assisted trace analysis in Windows Performance Analyzer",
+        "description": "Analyze performance traces with AI through MCP",
+        "url": "https://devblogs.microsoft.com/performance-diagnostics/wpa-mcp/",
+        "isNew": true,
+        "dateAdded": "2026-12-26"
+      },
+      {
         "title": "Copilot Code Reviews for Azure Repos is generally available",
         "description": "Copilot reviews pull requests in Azure Repos, now GA",
         "url": "https://devblogs.microsoft.com/devops/copilot-code-reviews-for-azure-repos-is-generally-available/",
@@ -223,7 +293,7 @@
         "title": "Visual Studio November Update – Faster Workflows, Better Reviews",
         "description": "VS 18.12: Change Groups and faster review workflows with Copilot",
         "url": "https://devblogs.microsoft.com/visualstudio/visual-studio-november-update-faster-workflows-better-reviews/",
-        "isNew": true,
+        "isNew": false,
         "dateAdded": "2026-12-05"
       },
       {
@@ -799,6 +869,41 @@
     "title": "GitHub Blog",
     "icon": "🐙",
     "resources": [
+      {
+        "title": "These are the Copilot skills GitHub employees use every day",
+        "description": "Five GitHub employees share their everyday Copilot skills",
+        "url": "https://github.blog/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/",
+        "isNew": true,
+        "dateAdded": "2026-12-26"
+      },
+      {
+        "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+        "description": "Answers on Fusion model selection and more from Copilot Day",
+        "url": "https://github.blog/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
+        "isNew": true,
+        "dateAdded": "2026-12-26"
+      },
+      {
+        "title": "How to use evals to make GitHub Copilot more effective",
+        "description": "Step-by-step guide to evaluating and improving Copilot skills",
+        "url": "https://github.blog/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
+        "isNew": true,
+        "dateAdded": "2026-12-26"
+      },
+      {
+        "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
+        "description": "Analysis of energy savings from Fusion on agent tasks",
+        "url": "https://github.blog/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
+        "isNew": true,
+        "dateAdded": "2026-12-26"
+      },
+      {
+        "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+        "description": "How Copilot Fusion picks models and workflows each turn",
+        "url": "https://github.blog/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+        "isNew": true,
+        "dateAdded": "2026-12-26"
+      },
       {
         "title": "GitHub Copilot app for Beginners: Run several agents at once",
         "description": "Learn how to run parallel agents in the GitHub Copilot app",
@@ -1394,6 +1499,97 @@
     "icon": "📝",
     "resources": [
       {
+        "title": "Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot",
+        "description": "New Anthropic Claude models available in Copilot",
+        "url": "https://github.blog/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/",
+        "isNew": true,
+        "dateAdded": "2026-12-26"
+      },
+      {
+        "title": "GPT-Ada is now in private preview for GitHub Copilot",
+        "description": "OpenAI's GPT-Ada enters private preview in Copilot",
+        "url": "https://github.blog/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot/",
+        "isNew": true,
+        "dateAdded": "2026-12-26"
+      },
+      {
+        "title": "Gemini Helium in GitHub Copilot",
+        "description": "Google's Gemini Helium is generally available in Copilot",
+        "url": "https://github.blog/changelog/2026-12-18-gemini-helium-in-github-copilot/",
+        "isNew": true,
+        "dateAdded": "2026-12-26"
+      },
+      {
+        "title": "GitHub Copilot models deprecated on December 18, 2026",
+        "description": "Models retired from GitHub Copilot on December 18",
+        "url": "https://github.blog/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026/",
+        "isNew": true,
+        "dateAdded": "2026-12-26"
+      },
+      {
+        "title": "Customize GitHub Copilot in the cloud with dotfiles",
+        "description": "Bring personal skills, agents, and instructions to the cloud",
+        "url": "https://github.blog/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles/",
+        "isNew": true,
+        "dateAdded": "2026-12-26"
+      },
+      {
+        "title": "GitHub Copilot models deprecated on December 14, 2026",
+        "description": "Models retired from most Copilot experiences on December 14",
+        "url": "https://github.blog/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026/",
+        "isNew": true,
+        "dateAdded": "2026-12-26"
+      },
+      {
+        "title": "Copilot code review: Max, Adaptive, security scans, and discount",
+        "description": "Code review adds Max, Adaptive, and GA security scans",
+        "url": "https://github.blog/changelog/2026-12-15-copilot-code-review-max-adaptive-security-scans-and-holiday-discount/",
+        "isNew": true,
+        "dateAdded": "2026-12-26"
+      },
+      {
+        "title": "Decision models in GitHub Copilot",
+        "description": "Use decision models from the Copilot CLI and SDK (preview)",
+        "url": "https://github.blog/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/",
+        "isNew": true,
+        "dateAdded": "2026-12-26"
+      },
+      {
+        "title": "Programmatic tool calling in GitHub Copilot",
+        "description": "Opt in to programmatic tool calling in Copilot",
+        "url": "https://github.blog/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/",
+        "isNew": true,
+        "dateAdded": "2026-12-26"
+      },
+      {
+        "title": "Severity filters for GitHub Copilot code review",
+        "description": "Choose which comment severities Copilot code review posts",
+        "url": "https://github.blog/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga/",
+        "isNew": true,
+        "dateAdded": "2026-12-26"
+      },
+      {
+        "title": "GitHub Copilot in Visual Studio — November update",
+        "description": "More control over context, permissions, and customization",
+        "url": "https://github.blog/changelog/2026-12-07-github-copilot-in-visual-studio-november-update-2/",
+        "isNew": true,
+        "dateAdded": "2026-12-26"
+      },
+      {
+        "title": "Connect Azure DevOps, Trello, Cypress, and more to Copilot",
+        "description": "17 more services you can connect to Copilot",
+        "url": "https://github.blog/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot/",
+        "isNew": true,
+        "dateAdded": "2026-12-26"
+      },
+      {
+        "title": "Copilot code review: Dependency vulnerability and license compliance scans",
+        "description": "Scan pull requests for vulnerable deps and license issues",
+        "url": "https://github.blog/changelog/2026-12-03-copilot-code-review-dependency-scans/",
+        "isNew": true,
+        "dateAdded": "2026-12-26"
+      },
+      {
         "title": "GitHub Copilot app, Microsoft Ignite releases",
         "description": "Copilot app updates and Azure DevOps integration preview",
         "url": "https://github.blog/changelog/2026-11-17-github-copilot-app-microsoft-ignite-releases",
@@ -1411,7 +1607,7 @@
         "title": "GitHub Copilot Fusion updates: more availability, benchmarks, and models",
         "description": "Copilot Fusion now selectable in Visual Studio and github.com",
         "url": "https://github.blog/changelog/2026-11-17-github-copilot-fusion-updates-more-availability-benchmarks-and-models/",
-        "isNew": true,
+        "isNew": false,
         "dateAdded": "2026-12-05"
       },
       {
@@ -1679,6 +1875,48 @@
     "title": "Microsoft Learn Training",
     "icon": "🎓",
     "resources": [
+      {
+        "title": "Leveling up code reviews and pull requests with GitHub Copilot",
+        "description": "Use Copilot to improve code reviews and pull requests",
+        "url": "https://learn.microsoft.com/training/modules/code-reviews-pull-requests-github-copilot/",
+        "isNew": true,
+        "dateAdded": "2026-12-26"
+      },
+      {
+        "title": "Develop unit tests using GitHub Copilot tools",
+        "description": "Create and run unit tests with Copilot assistance",
+        "url": "https://learn.microsoft.com/training/modules/develop-unit-tests-using-github-copilot-tools/",
+        "isNew": true,
+        "dateAdded": "2026-12-26"
+      },
+      {
+        "title": "Work orchestration with GitHub Copilot",
+        "description": "Learn to orchestrate development work with Copilot",
+        "url": "https://learn.microsoft.com/training/modules/work-orchestration-github-copilot/",
+        "isNew": true,
+        "dateAdded": "2026-12-26"
+      },
+      {
+        "title": "Manage source control and code review with GitHub Copilot",
+        "description": "Apply Copilot to source control and code review tasks",
+        "url": "https://learn.microsoft.com/training/modules/manage-source-control-code-review-github-copilot/",
+        "isNew": true,
+        "dateAdded": "2026-12-26"
+      },
+      {
+        "title": "Management and customization considerations with GitHub Copilot",
+        "description": "Plan how to manage and customize GitHub Copilot",
+        "url": "https://learn.microsoft.com/training/modules/github-copilot-management-and-customizations/",
+        "isNew": true,
+        "dateAdded": "2026-12-26"
+      },
+      {
+        "title": "Develop AI-enabled apps using the GitHub Copilot SDK",
+        "description": "Build AI-enabled applications with the Copilot SDK",
+        "url": "https://learn.microsoft.com/training/modules/develop-ai-enabled-apps-using-github-copilot-sdk/",
+        "isNew": true,
+        "dateAdded": "2026-12-26"
+      },
       {
         "title": "Develop code features using GitHub Copilot tools",
         "description": "1hr 14min training module",
