@@ -56,14 +56,14 @@
         "title": "Copilot install and states in Visual Studio",
         "description": "Understand Copilot installation and status states in the IDE",
         "url": "https://learn.microsoft.com/visualstudio/ide/visual-studio-github-copilot-install-and-states",
-        "isNew": true,
+        "isNew": false,
         "dateAdded": "2026-12-12"
       },
       {
         "title": "Work with GitHub accounts in Visual Studio",
         "description": "Add and manage GitHub accounts used by Copilot",
         "url": "https://learn.microsoft.com/visualstudio/ide/work-with-github-accounts",
-        "isNew": true,
+        "isNew": false,
         "dateAdded": "2026-12-12"
       },
       {
@@ -248,6 +248,13 @@
     "icon": "📝",
     "resources": [
       {
+        "title": "Aspire skills are now an agent plugin",
+        "description": "Set up Aspire skills for GitHub Copilot and other coding agents",
+        "url": "https://devblogs.microsoft.com/aspire/aspire-agent-skills-plugins/",
+        "isNew": true,
+        "dateAdded": "2027-01-02"
+      },
+      {
         "title": "GitHub Copilot meets Microsoft IQ!",
         "description": "Bring Microsoft IQ work context to your coding assistant",
         "url": "https://devblogs.microsoft.com/microsoft365dev/github-copilot-meets-microsoft-iq/",
@@ -286,7 +293,7 @@
         "title": "MSVC Build Tools version 14.52 now generally available",
         "description": "Upgrade to MSVC 14.52 with the @Modernize Copilot agent",
         "url": "https://devblogs.microsoft.com/cppblog/msvc-build-tools-version-14-52-now-generally-available/",
-        "isNew": true,
+        "isNew": false,
         "dateAdded": "2026-12-12"
       },
       {
@@ -869,6 +876,20 @@
     "title": "GitHub Blog",
     "icon": "🐙",
     "resources": [
+      {
+        "title": "Coding agents, automation, and Git: Top blog posts of 2026",
+        "description": "The GitHub Blog stories readers turned to most for agents and automation",
+        "url": "https://github.blog/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/",
+        "isNew": true,
+        "dateAdded": "2027-01-02"
+      },
+      {
+        "title": "What if your data analytics agent can learn in between requests?",
+        "description": "How GitHub’s Qubot analytics agent learns from past sessions and queries",
+        "url": "https://github.blog/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/",
+        "isNew": true,
+        "dateAdded": "2027-01-02"
+      },
       {
         "title": "These are the Copilot skills GitHub employees use every day",
         "description": "Five GitHub employees share their everyday Copilot skills",
@@ -1499,6 +1520,132 @@
     "icon": "📝",
     "resources": [
       {
+        "title": "Automations cron trigger and more in Copilot for JetBrains",
+        "description": "Cron scheduling, inline chat handoff, and MCP elicitation support",
+        "url": "https://github.blog/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/",
+        "isNew": true,
+        "dateAdded": "2027-01-02"
+      },
+      {
+        "title": "Separate policy for Copilot in GitHub Mobile",
+        "description": "Enterprises can now control Copilot in GitHub Mobile separately",
+        "url": "https://github.blog/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga/",
+        "isNew": true,
+        "dateAdded": "2027-01-02"
+      },
+      {
+        "title": "List Code Quality findings with the GitHub MCP server",
+        "description": "New MCP tool lets agents find and triage code quality findings",
+        "url": "https://github.blog/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server/",
+        "isNew": true,
+        "dateAdded": "2027-01-02"
+      },
+      {
+        "title": "Copilot app versions now in the usage metrics API",
+        "description": "Per-user reports now show the latest Copilot app version",
+        "url": "https://github.blog/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga/",
+        "isNew": true,
+        "dateAdded": "2027-01-02"
+      },
+      {
+        "title": "GitHub Copilot is now generally available in Xcode",
+        "description": "Use Copilot in the Xcode 27.3 built-in coding assistant",
+        "url": "https://github.blog/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga/",
+        "isNew": true,
+        "dateAdded": "2027-01-02"
+      },
+      {
+        "title": "MCP Apps in the GitHub Copilot app",
+        "description": "Interactive MCP Apps are in public preview in the Copilot app",
+        "url": "https://github.blog/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview/",
+        "isNew": true,
+        "dateAdded": "2027-01-02"
+      },
+      {
+        "title": "Agent Merge in the cloud adds review fixes",
+        "description": "Auto-fix review feedback and alerts, with policy-based rollout",
+        "url": "https://github.blog/changelog/2026-12-15-agent-merge-in-the-cloud-adds-review-fixes-and-easier-rollout-at-scale/",
+        "isNew": true,
+        "dateAdded": "2027-01-02"
+      },
+      {
+        "title": "Copilot Automations: easier sharing and new tools",
+        "description": "Copy and share automations, work with artifacts, and switch branches",
+        "url": "https://github.blog/changelog/2026-12-15-copilot-automations-easier-sharing-and-new-tools/",
+        "isNew": true,
+        "dateAdded": "2027-01-02"
+      },
+      {
+        "title": "GitHub Copilot now supports computer use in cloud sessions",
+        "description": "Copilot can run, test, and debug desktop and web apps in the cloud",
+        "url": "https://github.blog/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option/",
+        "isNew": true,
+        "dateAdded": "2027-01-02"
+      },
+      {
+        "title": "Kimi K3.1 Pro is now available in GitHub Copilot",
+        "description": "Moonshot AI's open-weight coding model is generally available",
+        "url": "https://github.blog/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot/",
+        "isNew": true,
+        "dateAdded": "2027-01-02"
+      },
+      {
+        "title": "New ways to build and test with Copilot in the cloud",
+        "description": "Filesystem, terminal, port forwarding, and Tailscale in cloud sandboxes",
+        "url": "https://github.blog/changelog/2026-12-15-new-ways-to-build-and-test-with-copilot-in-the-cloud/",
+        "isNew": true,
+        "dateAdded": "2027-01-02"
+      },
+      {
+        "title": "Improvements to GitHub Copilot usage reporting",
+        "description": "Fixes to cloud agent and code review session counts",
+        "url": "https://github.blog/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga/",
+        "isNew": true,
+        "dateAdded": "2027-01-02"
+      },
+      {
+        "title": "Image generation in GitHub Copilot is generally available",
+        "description": "Create and edit images from chat and save them to your project",
+        "url": "https://github.blog/changelog/2026-12-10-image-generation-in-copilot-ga/",
+        "isNew": true,
+        "dateAdded": "2027-01-02"
+      },
+      {
+        "title": "GitHub Desktop 4.0: Copilot-assisted and per-account commits",
+        "description": "Copilot splits changes into focused commits; per-account identity",
+        "url": "https://github.blog/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga/",
+        "isNew": true,
+        "dateAdded": "2027-01-02"
+      },
+      {
+        "title": "Work with Office files in the GitHub Copilot app",
+        "description": "Preview Word, Excel, and PowerPoint editing in the Copilot app",
+        "url": "https://github.blog/changelog/2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app/",
+        "isNew": true,
+        "dateAdded": "2027-01-02"
+      },
+      {
+        "title": "GitHub Copilot in VS Code, November 2026 releases",
+        "description": "Browser use, Inbox mode, chat windows, and sandbox improvements",
+        "url": "https://github.blog/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases/",
+        "isNew": true,
+        "dateAdded": "2027-01-02"
+      },
+      {
+        "title": "Copilot usage metrics API adds user pull request activity",
+        "description": "User reports now show pull requests created, reviewed, and merged",
+        "url": "https://github.blog/changelog/2026-12-04-copilot-usage-metrics-api-adds-pull-request-activity-to-user-reports/",
+        "isNew": true,
+        "dateAdded": "2027-01-02"
+      },
+      {
+        "title": "Copilot server-to-server authentication is generally available",
+        "description": "Services using the Copilot SDK can use GitHub App installation tokens",
+        "url": "https://github.blog/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available/",
+        "isNew": true,
+        "dateAdded": "2027-01-02"
+      },
+      {
         "title": "Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot",
         "description": "New Anthropic Claude models available in Copilot",
         "url": "https://github.blog/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/",
@@ -1593,14 +1740,14 @@
         "title": "GitHub Copilot app, Microsoft Ignite releases",
         "description": "Copilot app updates and Azure DevOps integration preview",
         "url": "https://github.blog/changelog/2026-11-17-github-copilot-app-microsoft-ignite-releases",
-        "isNew": true,
+        "isNew": false,
         "dateAdded": "2026-12-12"
       },
       {
         "title": "GPT-6.3 Astra in GitHub Copilot",
         "description": "New model available in the Visual Studio model picker",
         "url": "https://github.blog/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/",
-        "isNew": true,
+        "isNew": false,
         "dateAdded": "2026-12-12"
       },
       {
@@ -1875,6 +2022,20 @@
     "title": "Microsoft Learn Training",
     "icon": "🎓",
     "resources": [
+      {
+        "title": "Accelerate development with Copilot in the cloud",
+        "description": "Delegate tasks to Copilot in the cloud while keeping control",
+        "url": "https://learn.microsoft.com/training/modules/github-copilot-code-agent/",
+        "isNew": true,
+        "dateAdded": "2027-01-02"
+      },
+      {
+        "title": "Configure GitHub Copilot instructions and create custom agents",
+        "description": "Instruction files, prompt files, custom agents, and handoffs in VS Code",
+        "url": "https://learn.microsoft.com/training/modules/configure-customize-github-copilot-visual-studio-code/",
+        "isNew": true,
+        "dateAdded": "2027-01-02"
+      },
       {
         "title": "Leveling up code reviews and pull requests with GitHub Copilot",
         "description": "Use Copilot to improve code reviews and pull requests",
